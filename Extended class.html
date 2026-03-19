@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="info"></p>
+    <script>
+        class car{
+            constructor(brand){
+                this.carname = brand;
+            };
+            present(){
+                return 'I have a car -' + this.carname;
+            }
+        };
+        class Model extends car {
+            constructor(brand, mod){
+                super(brand);
+                this.model = mod;
+
+        }
+        show(){
+            return this.present() + ' It is a ' + this.model
+        }
+    };
+        let  myCar = new Model('ford', 'mustang')
+       document.getElementById("info").innerHTML = myCar.show();
+       let myCar2 = new Model('tesla', 'cybertruck') 
+       document.write(myCar2.show())
+    </script>
+</body>
+</html>
